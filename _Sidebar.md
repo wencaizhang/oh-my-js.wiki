@@ -1,3 +1,1 @@
-## I'm sidebar for try
-
-## oh!
+## I'm sidebar just for fun!
